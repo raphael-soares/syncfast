@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.25.1](https://github.com/raphael-soares/syncfast/compare/v0.25.0...v0.25.1) (2026-12-29)
+
+
+### Documentation
+
+* point at renamed skills ([#132](https://github.com/raphael-soares/syncfast/issues/132)) ([7bc4b6b](https://github.com/raphael-soares/syncfast/commit/7bc4b6b57c0cdfa9d90dcdc7089946dc7de61e99))
+
 ## [0.25.0](https://github.com/raphael-soares/syncfast/compare/v0.24.0...v0.25.0) (2026-11-26)
 
 
