@@ -13,9 +13,9 @@
 - Never log, print or return the backup key.
 - All UI text is English. Buttons use Title Case and a verb, with `…` when they ask for more input.
 - No em or en dashes anywhere (code, comments, docs, commits).
-- Comments default to zero; see the `comentarios` skill. Structural decisions go in `docs/adr/`.
+- Comments default to zero; see the `code-comments` skill. Structural decisions go in `docs/adr/`.
 - Commits follow Conventional Commits and carry no `Co-Authored-By`; lefthook enforces both.
-- Tests assert observable behaviour (see the `testes` skill). Integration tests use only `type = local` rclone remotes and an explicit `Paths`.
+- Tests assert observable behaviour (see the `writing-tests` skill). Integration tests use only `type = local` rclone remotes and an explicit `Paths`.
 - Definition of done: `just check` is green and the new behaviour has a test.
 
 ## Docs
